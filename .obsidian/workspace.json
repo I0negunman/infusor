@@ -14,10 +14,10 @@
               "type": "pdf",
               "state": {
                 "file": "Datasheets/bq29209.pdf",
-                "page": 1,
-                "left": -412,
-                "top": 629,
-                "zoom": 0.9
+                "page": 15,
+                "left": -23,
+                "top": 710,
+                "zoom": 1.7
               },
               "icon": "lucide-file-text",
               "title": "bq29209"
@@ -46,10 +46,10 @@
               "type": "pdf",
               "state": {
                 "file": "Datasheets/bq34z100-G1.pdf",
-                "page": 47,
-                "left": -7,
-                "top": 451,
-                "zoom": 2.0637254901960786
+                "page": 54,
+                "left": -233,
+                "top": 48,
+                "zoom": 1.2
               },
               "icon": "lucide-file-text",
               "title": "bq34z100-G1"
@@ -70,7 +70,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -241,20 +241,20 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "c1a5d124ea7a3283",
+  "active": "55e7e963d5dd3068",
   "lastOpenFiles": [
-    "Datasheets/LTC4002.pdf",
-    "pcb_design/accumulator_part/History/Sheet2.~(65).SchDoc.Zip",
-    "pcb_design/accumulator_part/History/Sheet2.~(65).SchDoc",
+    "pcb_design/accumulator_part/History/accumulator_part.~(15).PrjPcb.Zip",
+    "pcb_design/accumulator_part/History/accumulator_part.~(15).PrjPcb",
     "pcb_design/accumulator_part/PCB1.$$$",
-    "pcb_design/accumulator_part/History/PCB1.~(9).PcbDoc.Zip",
-    "pcb_design/accumulator_part/History/PCB1.~(9).PcbDoc",
-    "Datasheets/bq29209.pdf",
+    "pcb_design/accumulator_part/History/PCB1.~(10).PcbDoc.Zip",
+    "pcb_design/accumulator_part/History/PCB1.~(10).PcbDoc",
+    "3d_model_prefinal/~$screen_hat.SLDPRT",
+    "3d_model_prefinal/~$oled_SCREEN_BUTTONS.SLDPRT",
+    "3d_model_prefinal/~$gear_big_0.5m_N20.SLDPRT",
+    "3d_model_prefinal/~$outer_case_part_1.SLDPRT",
+    "3d_model_prefinal/~$magnet_handler.SLDPRT",
+    "3d_model_prefinal/~$lid.SLDPRT",
     "Купить.md",
-    "pcb_design/accumulator_part/History/PCB1.~(8).PcbDoc.Zip",
-    "pcb_design/accumulator_part/History/PCB1.~(8).PcbDoc",
-    "pcb_design/accumulator_part/History/PCB1.~(7).PcbDoc.Zip",
-    "pcb_design/accumulator_part/History/PCB1.~(7).PcbDoc",
     "README.md"
   ]
 }
