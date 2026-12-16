@@ -194,6 +194,8 @@
   },
   "active": "c1a5d124ea7a3283",
   "lastOpenFiles": [
+    "pcb_design/PCB_inverted_magnetic_encoder_improved.pdf",
+    "pcb_design/PCB1.pdf",
     "pcb_design/PCB_inverted_accumulator_BMS_improved.pdf",
     "pcb_design/accumulator_part/History/accumulator_part.~(18).PrjPcb.Zip",
     "pcb_design/accumulator_part/History/accumulator_part.~(18).PrjPcb",
@@ -203,8 +205,6 @@
     "3d_model_prefinal/print_files/syringe_piston_pusher.STL",
     "3d_model_prefinal/print_files/screen_hat.STL",
     "3d_model_prefinal/print_files/outer_case_part_1.STL",
-    "3d_model_prefinal/print_files/main_case_part.STL",
-    "3d_model_prefinal/print_files/lid.STL",
     "pcb_design/PCB_inverted_accumulator_top.png",
     "pcb_design/PCB_inverted_accumulator_bottom.png",
     "Купить.md",
